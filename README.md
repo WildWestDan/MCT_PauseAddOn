@@ -1,6 +1,6 @@
 # Pause Menu Button Add-On for the Minecraft Charity Tracker
 
-This is an Add-On datapack for the [Minecraft Charity Tracker](https://github.com/WildWestDan/ExtraLifeMinecraftMultiTracker) that adds a button in your Minecraft Game Menu to let you and your server players easily access the main menu without having to remember `/trigger MCT`.
+This is an Add-On datapack for the [Minecraft Charity Tracker](https://modrinth.com/datapack/charity-tracker) that adds a button in your Minecraft Game Menu to let you and your server players easily access the main menu without having to remember `/trigger MCT`.
 
 ![Minecraft's Game Menu with the Minecraft Charity Tracker button added.](https://github.com/user-attachments/assets/277a7a75-8509-4305-b24a-e7ad08cdf5c8)
 
