@@ -21,7 +21,7 @@ jobs:
       - name: Package main datapack zip
         run: |
           mkdir -p dist
-          zip -r "dist/ELMMT_PauseAddOn-${{ steps.version.outputs.ver }}.zip" \
+          zip -r "dist/MCT_PauseAddOn-${{ steps.version.outputs.ver }}.zip" \
             pack.mcmeta \
             pack.png \
             data/ \
